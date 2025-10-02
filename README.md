@@ -1,4 +1,4 @@
-# saldo-bancario
+# Saldo bancário
 
 Um programa simples em JavaScript que exibe o saldo atual da conta do usuário.
 
